@@ -1,0 +1,9 @@
+- [/] Update dependencies for Firebase Auth and Credential Manager
+- [ ] Update `AlphaNote` data model with `userId`
+- [ ] Add Web Client ID to `strings.xml`
+- [ ] Create `GoogleSignInUtils.kt` for authentication logic
+- [ ] Implement `LoginScreen.kt` with Google Sign-In button
+- [ ] Update `NavScreensRoute.kt` and `NoteNavigation.kt`
+- [ ] Update `SplashScreen.kt` to redirect based on auth state
+- [ ] Update `NoteScreen.kt` and `InsertData.kt` for user data isolation
+- [ ] Add Logout functionality to `NoteScreen.kt`

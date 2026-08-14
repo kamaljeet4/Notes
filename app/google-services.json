@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165086038913",
+    "project_id": "alphanotes-6241c",
+    "storage_bucket": "alphanotes-6241c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165086038913:android:f7a22da7b9c0fe0a28b680",
+        "android_client_info": {
+          "package_name": "com.example.alphanotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3lqdJELyWqyvQPTZ4Rx89yLncpr5TeZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
